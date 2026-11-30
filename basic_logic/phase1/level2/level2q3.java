@@ -1,6 +1,6 @@
 //Take marks (0–100) and print the corresponding grade (A/B/C/D/F)
 
-package basic_logic;
+package basic_logic.phase1.level2;
 
 public class level2q3 {
     

@@ -1,5 +1,5 @@
 //Take three sides and check if they form a valid triangle
-package basic_logic.phase2;
+package basic_logic.phase1.level2;
 
 import java.util.Scanner;
 

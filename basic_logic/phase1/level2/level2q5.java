@@ -1,7 +1,5 @@
 //Take the hour of the day (0–23) and print “Good Morning”, “Good Afternoon”, “Good Evening”, or “Good Night”.
-
-package basic_logic;
-
+package basic_logic.phase1.level2;
 public class level2q5 {
 
     public static void meassage(int hour){

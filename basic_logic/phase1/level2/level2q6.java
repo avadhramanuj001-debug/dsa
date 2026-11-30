@@ -1,5 +1,5 @@
 //Check voting eligibility for a given age (18+).
-package basic_logic;
+package basic_logic.phase1.level2;
 
 public class level2q6 {
     public static void main(String args[]){

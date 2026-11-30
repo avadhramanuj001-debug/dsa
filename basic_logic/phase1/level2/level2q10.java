@@ -1,5 +1,5 @@
 //Take a month number (1–12) and print the number of days in that month (ignore leap years).
-package basic_logic.phase2;
+package basic_logic.phase1.level2;
 
 public class level2q10 {
 

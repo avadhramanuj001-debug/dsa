@@ -1,5 +1,5 @@
 //Take a day number (1–7) and print the corresponding day name
-package basic_logic.phase2;
+package basic_logic.phase1.level2;
 
 public class level2q9 {
 public static  void main (String args[]){

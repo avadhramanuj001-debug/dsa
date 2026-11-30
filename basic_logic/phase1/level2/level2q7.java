@@ -1,6 +1,6 @@
 //Take two numbers and determine whether both are even, both are odd, or one is even and one is odd.
 
-package basic_logic;
+package basic_logic.phase1.level2;
 
 public class level2q7 {
     public static void main(String args[]){

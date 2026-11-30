@@ -1,5 +1,5 @@
 //Take an alphabet character and check if it lies between ‘a’ and ‘m’ or ‘n’ and ‘z’.
-package basic_logic;
+package basic_logic.phase1.level2;
 public class level2q8 {
     public static void main(String args[]){
         char alp = '2';

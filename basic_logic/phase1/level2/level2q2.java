@@ -1,5 +1,5 @@
 //If the sides form a valid triangle, determine whether it is equilateral, isosceles, or scalene.
-package basic_logic.phase2;
+package basic_logic.phase1.level2;
 
 import java.util.Scanner;
 

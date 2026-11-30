@@ -1,6 +1,6 @@
 //Check if one of two given numbers is a multiple of the other.
 
-package basic_logic;
+package basic_logic.phase1.level2;
 
 public class level2q4 {
     public static void main(String args[]){
