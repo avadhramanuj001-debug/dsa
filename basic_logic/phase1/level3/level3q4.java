@@ -7,6 +7,7 @@ public class level3q4 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n1 = sc.nextInt();
+        sc.close();
         if(n1 >= 0 && n1 <=9 || n1 >= -9 && n1 < 0){
             System.out.println(" single - digit");
         }else if (n1 >= 10 && n1 <= 99 || n1 >= -99 && n1 <= -10 ){

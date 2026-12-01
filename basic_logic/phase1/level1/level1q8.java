@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Take a temperature value and print “Cold”, “Warm”, or “Hot” using range conditions.
 
 import java.util.Scanner;
@@ -17,6 +19,7 @@ public class level1q8 {
         else{
           System.out.println(" the temp is hot");
         }
+        sc.close();
         
     }
 }

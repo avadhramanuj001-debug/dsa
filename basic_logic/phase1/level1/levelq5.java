@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Check if a given year is a leap year.
 
 import java.util.Scanner;
@@ -13,5 +15,6 @@ public class levelq5 {
     }else{
         System.out.println("not leap year ");
     }
+    sc.close();
  }   
 }

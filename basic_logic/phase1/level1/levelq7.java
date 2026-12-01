@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Take three numbers and print the largest.
 
 import java.util.Scanner;
@@ -24,6 +26,7 @@ public class levelq7 {
         else {
             System.out.println(" all the number are equal ");
         }
+    sc.close();
     
 } 
 }

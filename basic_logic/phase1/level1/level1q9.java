@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Take a character and check if it’s a vowel or consonant
 
 public class level1q9 {
@@ -19,7 +21,7 @@ public class level1q9 {
     char ch = 'a';
     char lower = Character.toLowerCase(ch);
 
-    if(ch == 'a' || ch == 'e'  || ch =='i' || ch =='o' || ch =='u'){
+    if(lower == 'a' || lower == 'e'  || lower =='i' || lower =='o' || lower =='u'){
     System.out.println(" is vowel");
     }else{
         System.out.println("is consonat ");

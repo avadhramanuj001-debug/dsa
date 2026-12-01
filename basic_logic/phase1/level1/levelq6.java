@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Take two numbers and print the larger one.
 
 import java.util.Scanner;
@@ -14,5 +16,6 @@ public static void main(String args[]){
         System.out.println(" the n1  larger " + n1);
     }else
         System.out.println(" the secodn number is largers " + n2);
+    sc.close();
 }    
 }

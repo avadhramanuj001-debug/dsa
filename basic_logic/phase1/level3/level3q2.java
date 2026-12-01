@@ -7,6 +7,7 @@ public class level3q2 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int mv = sc.nextInt();
+        sc.close();
         int n1 = mv / 100;
         int tn2 = mv - n1 * 100;
         int n2 = tn2 / 10;

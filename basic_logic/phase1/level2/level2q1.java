@@ -16,6 +16,7 @@ public class level2q1 {
         int a = sc.nextInt();
         int b = sc.nextInt();
         int c = sc.nextInt();
+        sc.close();
 
         if (a + b > c && a + c > b && b + c > a) {
             System.out.println("Valid triangle");

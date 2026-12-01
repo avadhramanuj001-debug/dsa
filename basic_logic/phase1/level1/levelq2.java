@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Check if a number is even or odd.
 
 import java.util.Scanner;
@@ -20,5 +22,6 @@ public class levelq2 {
   System.out.println("invaild number");
    }
 
+   sc.close();
   }  
 }

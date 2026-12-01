@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 //Check if a number is divisible by both 3 and 5.
 
 import java.util.Scanner;
@@ -14,5 +16,6 @@ public class levelq4 {
     }else {
     System.out.println("not divisible by 5 and 3  ");
     }
+    sc.close();
     }
 }

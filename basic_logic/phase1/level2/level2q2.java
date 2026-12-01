@@ -10,6 +10,7 @@ public class level2q2 {
         int a = sc.nextInt();
         int b = sc.nextInt();
         int c = sc.nextInt();
+        sc.close();
 
         // to check if triangle side are valid or invalid 
         if (a + b > c && b + c > a && a + c > b) {

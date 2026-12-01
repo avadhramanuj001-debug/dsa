@@ -7,6 +7,7 @@ import java.util.Scanner;
  public static void main(String[] args) {
      Scanner sc = new Scanner(System.in);
      int mv = sc.nextInt();
+     sc.close();
      int mv_first_d = mv/1000;
      int mv_last_d = mv % 10;
 

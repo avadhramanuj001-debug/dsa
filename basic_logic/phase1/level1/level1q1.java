@@ -1,3 +1,5 @@
+package basic_logic.phase1.level1;
+
 // Take a number and print whether it’s positive, negative, or zero.
 import  java.util.Scanner;
 
@@ -22,5 +24,6 @@ public class level1q1 {
     else {
         System.out.println("the number is invalid ");
     }
+    sc.close();
 }
 }
