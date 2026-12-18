@@ -5,7 +5,7 @@ public class level4q9 {
         int arr[] = {12,33,44,55,66,77,12,99};
         int arr2[] = new int[arr.length]; 
         int count = 0; int n = 0;
-
+      
         for(int i=0; i<arr.length; i++){
              for(int j =0; j<arr.length; j++){
                  if(arr[i] == arr[j]){
