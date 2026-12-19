@@ -21,7 +21,7 @@ public class level5q9 {
        for (int i = 0; i < arr.length; i++) {
             boolean bool = false;
             for (int j = 0; j < i; j++) {
-                if(arr[i] == arr[j]){
+                if(arr[i] == arr[j] ){
                     bool = true;
                     break;
                 }    
