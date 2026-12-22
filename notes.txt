@@ -1,8 +1,0 @@
-in level 2 question 1 and I find that I am too foucs on one things or say one way that I forget too think if there are other way or not 
-
-and also that dry run and planning is also impornt befor codeing will have time as well 
-and I need to think about eage case or border case what happen in that 
-
-and if all the condtions should follow or only few is enough
-
-and also if there are any simple way to this or not 
